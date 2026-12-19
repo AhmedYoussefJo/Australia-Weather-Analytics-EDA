@@ -19,7 +19,7 @@ A comprehensive **Exploratory Data Analysis (EDA)** study investigating continen
 ## 🔍 Key Findings & Analytical Highlights
 
 1. **Continental Precipitation Imbalance:**
-   - 75.8% Dry days vs. 21.9% Rain days (Rainfall ≥ 1.0 mm) across 145,460 observations.
+   - Analysed dry versus rain days (Rainfall ≥ 1.0 mm) across 145,460 observations.
 2. **Location-Specific Median Imputation:**
    - Addressed systemic missing data by calculating group-level medians per weather station (`df.groupby('Location')`), preserving local microclimates (from tropical Cairns to arid Alice Springs) without distorting physical baselines.
 3. **Intra-Day Diurnal Delta Engineering:**
@@ -34,8 +34,8 @@ A comprehensive **Exploratory Data Analysis (EDA)** study investigating continen
 
 ## 📊 Repository Contents
 - `rain_analysis_copy.ipynb`: Complete exploratory data analysis, geospatial imputation logic, and statistical visualizations.
-- `app.py`: Interactive production dashboard developed using Plotly and Dash (featuring 5 analytical workspaces and multi-level dynamic filtering).
-- `report_eda_AUSWeather.pdf`: Publication-grade 16:9 widescreen executive presentation deck detailing the complete methodology and visual findings.
+- `app.py`: Interactive Dash dashboard developed using Plotly and Dash (featuring 5 analytical workspaces and multi-level dynamic filtering).
+- `report_eda_AUSWeather.pdf`: 16:9 widescreen presentation deck detailing the complete methodology and visual findings.
 
 ---
 
